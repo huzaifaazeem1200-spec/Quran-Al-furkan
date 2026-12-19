@@ -1,0 +1,6 @@
+{
+  "name": "قرآن الفرقان",
+  "description": "A serene liquid-glass Quran recitation player featuring Yasir Al-Dosari, all 114 surahs with Juz filtering, ambient nature mixer, favorites, offline queue, and a Read & Reflect hub for Ayahs, Duas, and Hadiths.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
